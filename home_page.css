@@ -101,7 +101,7 @@ header nav a:focus-visible {
   display: flex;
   flex-direction: column;
   align-items: center;
-  text-align: canter;}
+  text-align: center;}
 
 .featured_explainer h2{
   color: blue;
@@ -139,3 +139,73 @@ header nav a:focus-visible {
   height: 350px;
   object-fit: cover;
   border-radius: 10px;}
+
+/* -------------------------------------------- */
+  /* News Explained Page */
+.news {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 30px;
+    padding: 40px 5%;
+}
+
+.news > section {
+    grid-column: 1 / -1;
+}
+
+.news > article {
+    grid-column: 1;
+}
+
+.news > aside {
+    display: grid;
+    grid-column: 2;
+    grid-row: 2 / 4;
+    gap: 30px;
+    align-content: start;
+}
+
+.news > section, .news > article, .news > aside > section {
+    background-color: #FFFFFF;
+    border: 1px solid #64748B;
+    border-radius: 10px;
+    padding: 24px;
+}
+
+.news img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+.news figure {
+    margin: 20px 0;
+}
+
+.news h3 {
+    margin: 24px 0 8px;
+}
+
+.news p {
+    margin-bottom: 12px;
+}
+
+.news a {
+    color: #2563EB;
+}
+
+.news > aside > section:nth-of-type(2){
+    background-color: #F4B942;
+    color: #0F172A;
+}
+
+@media (max-width: 800px) {
+    .news {
+        grid-template-columns: 1fr;
+    }
+
+    .news > aside {
+        grid-column: 1;
+        grid-row: auto;
+    }
+}
