@@ -4,18 +4,11 @@
   padding: 0;
   box-sizing: border-box;}
 
-:root{
-    --navy: #0F172A;
-    --blue: #2563EB;
-    --gold: #F4B942;
-    --gray: #64748B;
-    --off-white: #F8FAFC;}
-
 body{
   font-family: 'Inter',Arial,sans-serif;
   font-size: 16px;
   line-height: 1.6;
-  color: var(--navy);
+  color: navy;
   background-color: var(--off-white);}
 
 header{
@@ -31,13 +24,13 @@ header nav{
 
 header nav a{
   text-decoration: none;
-  color: var(--navy);
+  color: navy;
   font-weight: bold;
   font-size: 16px;}
 
 header nav a:hover{
-  color: var(--blue);}
+  color: blue;}
 
 header nav a:focus-visible {
-  outline: 2px solid var(--blue);
+  outline: 2px solid blue;
   outline-offset: 4px;}
