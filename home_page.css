@@ -1,1 +1,18 @@
 
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;}
+
+:root {--navy: #0F172A;
+    --blue: #2563EB;
+    --gold: #F4B942;
+    --gray: #64748B;
+    --off-white: #F8FAFC;}
+
+body{
+  font-family: 'Inter',Arial,sans-serif;
+  font-size: 16px;
+  line-height: 1.6;
+  color: var(--navy);
+  background-color: var(--off-white);}
