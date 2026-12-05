@@ -4,7 +4,8 @@
   padding: 0;
   box-sizing: border-box;}
 
-:root {--navy: #0F172A;
+:root {
+    --navy: #0F172A;
     --blue: #2563EB;
     --gold: #F4B942;
     --gray: #64748B;
@@ -16,3 +17,27 @@ body{
   line-height: 1.6;
   color: var(--navy);
   background-color: var(--off-white);}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 5%;
+  background-color: white;}
+
+header nav{
+  display: flex;
+  gap: 30px;}
+
+header nav a{
+  text-decoration: none;
+  color: var(--navy);
+  font-weight: bold;
+  font-size: 16px;}
+
+header nav a:hover{
+  color: var(--blue);}
+
+header nav a: focus-visible {
+  outline: 2px solid var(--blue);
+  outline-offset: 4px;}
